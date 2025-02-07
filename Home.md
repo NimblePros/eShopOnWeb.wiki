@@ -17,21 +17,21 @@ The book covers the following topics and uses this sample repository to demonstr
 
 ## For Beginners
 
-Read the [Getting Started for Beginners guide](https://github.com/dotnet-architecture/eShopOnWeb/wiki/Getting-Started-for-Beginners) if you're new to programming with ASP.NET Core.
+Read the [Getting Started for Beginners guide](https://github.com/NimblePros/eShopOnWeb/wiki/Getting-Started-for-Beginners) if you're new to programming with ASP.NET Core.
 
 ## Walkthroughs
 
-We've created several [walkthroughs](https://github.com/dotnet-architecture/eShopOnWeb/wiki/Walkthroughs) to help demonstrate how easily you can deploy the eShopOnWeb sample to a variety of different destination hosts and platforms.
+We've created several [walkthroughs](https://github.com/NimblePros/eShopOnWeb/wiki/Walkthroughs) to help demonstrate how easily you can deploy the eShopOnWeb sample to a variety of different destination hosts and platforms.
 
 ## Explore
 
 While the associated e-book covers the general principles and patterns, the specific implementation details for much of the code is included in the source code and explained further here in the wiki:
 
-* [Architecture](https://github.com/dotnet-architecture/eShopOnWeb/wiki/Architecture)
-* [Patterns](https://github.com/dotnet-architecture/eShopOnWeb/wiki/Patterns)
-* [Code](https://github.com/dotnet-architecture/eShopOnWeb/wiki/Code)
-* [Tests](https://github.com/dotnet-architecture/eShopOnWeb/wiki/Tests)
+* [Architecture](https://github.com/NimblePros/eShopOnWeb/wiki/Architecture)
+* [Patterns](https://github.com/NimblePros/eShopOnWeb/wiki/Patterns)
+* [Code](https://github.com/NimblePros/eShopOnWeb/wiki/Code)
+* [Tests](https://github.com/NimblePros/eShopOnWeb/wiki/Tests)
 
 ## Frequently Asked Questions
 
-View the FAQ [here](https://github.com/dotnet-architecture/eShopOnWeb/wiki/Frequently-Asked-Questions)
+View the FAQ [here](https://github.com/NimblePros/eShopOnWeb/wiki/Frequently-Asked-Questions)
