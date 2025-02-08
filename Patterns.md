@@ -62,4 +62,12 @@ TBD
 
 ## Resources
 
-TBD
+These resources can help you learn more about the patterns mentioned in this application.
+
+### [DevIQ](https://deviq.com)
+- [Aggregate Pattern](https://deviq.com/domain-driven-design/aggregate-pattern)
+- [Entity Pattern](https://deviq.com/domain-driven-design/entity)
+- [Guard Clauses](https://deviq.com/design-patterns/guard-clause)
+- [Mediator Pattern](https://deviq.com/design-patterns/mediator-pattern)
+- [Repository Pattern](https://deviq.com/design-patterns/repository-pattern)
+- [Specification Pattern](https://deviq.com/design-patterns/specification-pattern)
