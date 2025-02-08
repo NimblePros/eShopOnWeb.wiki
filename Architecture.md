@@ -11,7 +11,7 @@ These are resources for learning more about Clean Architecture.
 - ▶️ [Clean Architecture with ASP.NET Core 7 (.NET Conf 2022)](https://www.youtube.com/watch?v=j6u7Pw6dyUw)
 - ▶️ [Clean Architecture with ASP.NET Core 6 (.NET Conf 2021)](https://www.youtube.com/watch?v=lkmvnjypENw&ab_channel=dotNET)
 
-### NimblePros Trainings
+### ![image](https://github.com/user-attachments/assets/b8ac5eef-61c2-46b0-8c44-18215647bc65) NimblePros Trainings
 
 - 🎓 [Introducing Clean Architecture (NimblePros Academy)](https://academy.nimblepros.com/p/learn-clean-architecture)
 - ▶️ [Clean Architecture with .NET 9 webinar](https://mailchi.mp/nimblepros/clean-architecture-dotnet-9-recording)
