@@ -11,5 +11,3 @@
 - [Frequently Asked Questions](https://github.com/NimblePros/eShopOnWeb/wiki/Frequently-Asked-Questions)
 
 ----
-
-[Edit the Sidebar](https://github.com/NimblePros/eShopOnWeb/wiki/_Sidebar/edit)
