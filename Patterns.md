@@ -1,5 +1,16 @@
 The eShopOnWeb reference application employs a number of software design patterns which are implemented either in the code itself, or with the assistance of various open source NuGet packages.
 
+- [MVC](https://github.com/NimblePros/eShopOnWeb/wiki/Patterns#mvc)
+- [Razor Pages](https://github.com/NimblePros/eShopOnWeb/wiki/Patterns#razor-pages)
+- [API Endpoints](https://github.com/NimblePros/eShopOnWeb/wiki/Patterns#api-endpoints)
+- [Mediator](https://github.com/NimblePros/eShopOnWeb/wiki/Patterns#mediator)
+- [Repository](https://github.com/NimblePros/eShopOnWeb/wiki/Patterns#repository)
+- [Specification](https://github.com/NimblePros/eShopOnWeb/wiki/Patterns#specification)
+- [Guard Clauses](https://github.com/NimblePros/eShopOnWeb/wiki/Patterns#guard-clauses)
+- [Entities](https://github.com/NimblePros/eShopOnWeb/wiki/Patterns#entities)
+- [Aggregates](https://github.com/NimblePros/eShopOnWeb/wiki/Patterns#aggregates)
+- [Resources](https://github.com/NimblePros/eShopOnWeb/wiki/Patterns#resources)
+
 ## MVC
 
 The front end of the application's web project implements the class Model-View-Controller pattern. It includes a number of controllers in its `Controllers` folder, which work with Views to return rendered HTML to the client, typically a browser. For example, the `OrderController` class includes an action method that returns a Detail view. The view is in the /Views/Order/Detail.cshtml file, and binds to a model of type `OrderViewModel` to render specific data within the razor view template.
